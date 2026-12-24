@@ -249,7 +249,7 @@ for (cluster in c("A", "B", "C", "D1", "D2", "E2", "E3", "F1", "F2", "F3")) {
   top_sites <- data_cluster %>% 
     arrange(desc(mut_escape_site)) %>% 
     head(n = 8) #only label top 8 sites on Figure S3D
-  write.table(top_sites,file = paste0("./DMS/figures/Mut_Trend/", cluster, "_test.txt"),sep = "\t") #.txt files for Figure S2C visualization
+  write.table(top_sites,file = paste0("./DMS/figures/Mut_Trend/", cluster, ".txt"),sep = "\t") #.txt files for Figure S2C visualization
   print(min(top_sites$mut_escape_site))
   cluster_color <- cluster_col[cluster]
   p[[cluster]] <- ggplot(data_cluster, aes(x = site, y = mut_escape_site)) + 
@@ -283,7 +283,7 @@ for (cluster in c("A", "B", "C", "D1", "D2", "E2", "E3", "F1", "F2", "F3")) {
       segment.size = 0.5,
       max.overlaps = Inf
     )
-  ggsave(paste0("./DMS/figures/Mut_Trend/", cluster, "_test.pdf"), plot = p[[cluster]], width = 8, height = 3)
+  ggsave(paste0("./DMS/figures/Mut_Trend/", cluster, ".pdf"), plot = p[[cluster]], width = 8, height = 3)
 }
 
 #### 3. Plot heatmap ####
