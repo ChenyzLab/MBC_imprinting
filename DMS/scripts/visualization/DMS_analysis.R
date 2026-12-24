@@ -307,7 +307,7 @@ mAb_df <- mAb_df[is.na(mAb_df$CohortType) == F,]
 mAb_choose <- mAb_df$mAb_Number
 mAb_df$antibody <- mAb_df$mAb_Number
 
-data <- merge(data[data$antibody %in% mAb_choose,], mAb_df[c(1,34:40,60)], by = "antibody")
+data <- merge(data[data$antibody %in% mAb_choose,], mAb_df[c(1,7:14)], by = "antibody")
 
 colnames(data)[2:170] <- unique(paste0(dms_avg$wildtype,dms_avg$site))
 
