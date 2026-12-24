@@ -1,0 +1,384 @@
+# load pdb file and remove ACE2 chain, PDB:8WE1
+#remove chain A
+
+#set grey,surface, hide sticks,set orient (using UI)
+#load BF7 RBD.pse (using UI)
+#cd C:/Users/cchan/file/work/cls/Lab/03.WYY_DMS/
+
+# label A region
+set_color A, [0.2, 0.47, 0.25]
+
+select eA, resi 455+460+456+403+475+505+417+493
+alter resi 455, b = 7.73739894377467
+alter resi 460, b = 7.30214403935734
+alter resi 456, b = 4.00346572691049
+alter resi 403, b = 3.66797632906174
+alter resi 475, b = 3.10709656840497
+alter resi 505, b = 2.53657899762238
+alter resi 417, b = 2.47302213643867
+alter resi 493, b = 2.24526474036167
+
+spectrum b, white A, eA, minimum=2, maximum=6
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/A_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/A_2
+save ./DMS/figures/pymol/A.pse
+
+select eA, resi 455
+
+# label B region
+set_color B, [0.8, 0.31, 0.24]
+
+select eB, resi 478+481+483+486+484+479+485+472
+alter resi 478, b = 14.2925338542671
+alter resi 481, b = 5.83405162246432
+alter resi 483, b = 5.69549937035631
+alter resi 486, b = 5.65001788860313
+alter resi 484, b = 5.37949526094972
+alter resi 479, b = 5.26196579355196
+alter resi 485, b = 4.12427283599928
+alter resi 472, b = 1.52392913148407
+
+spectrum b, white B, eB, minimum=2, maximum=6
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/B_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/B_2
+save ./DMS/figures/pymol/B.pse
+
+select eB, resi 478
+
+# label C region
+set_color C, [1, 0.87, 0.2]
+
+select eC, resi 490+493+484+452+494+449+483+481
+alter resi 490, b = 7.84231525969543
+alter resi 493, b = 7.47814900310808
+alter resi 484, b = 6.33322880196151
+alter resi 452, b = 6.20350727667429
+alter resi 494, b = 5.87314318772991
+alter resi 449, b = 5.63003754933345
+alter resi 483, b = 4.41970348242592
+alter resi 481, b = 3.70063402100718
+
+spectrum b,white C, eC, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/C_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/C_2
+save ./DMS/figures/pymol/C.pse
+
+select eC, resi 490
+
+# label D1 region
+set_color D1, [0.31, 0.87, 0.64]
+
+select eD1, resi 444+346+445+446+440+448+499+450
+alter resi 444, b = 12.2856747700947
+alter resi 346, b = 9.50835726970077
+alter resi 445, b = 9.18541427788652
+alter resi 446, b = 5.80572998939419
+alter resi 440, b = 5.45148173859033
+alter resi 448, b = 3.56265853772134
+alter resi 499, b = 2.63064750515411
+alter resi 450, b = 1.87619995503638
+
+spectrum b,white D1, eD1, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/D1_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/D1_2
+save ./DMS/figures/pymol/D1.pse
+
+select eD1, resi 444
+
+# label D2 region
+set_color D2, [0.29, 0.67, 0.19]
+
+select eD2, resi 445+446+440+444+500+499+449+498
+
+alter resi 445, b = 10.6105361705459
+alter resi 446, b = 8.37739812802428
+alter resi 440, b = 4.68919327097832
+alter resi 444, b = 4.46996866049933
+alter resi 500, b = 4.3430876548757
+alter resi 499, b = 2.9769898863861
+alter resi 449, b = 2.34764832841859
+alter resi 498, b = 1.74721355696767
+
+spectrum b,white D2, eD2, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/D2_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/D2_2
+save ./DMS/figures/pymol/D2.pse
+
+select eD2, resi 445
+
+# label E2 region
+set_color E2, [0.67, 0.21, 0.31]
+
+select eE2, resi 357+468+356+352+354+490+346+470
+
+alter resi 357, b = 7.47764454334633
+alter resi 468, b = 6.30249600394424
+alter resi 356, b = 3.83907580232084
+alter resi 352, b = 2.95474135714681
+alter resi 354, b = 2.47203825490106
+alter resi 490, b = 2.27945923118201
+alter resi 346, b = 2.1574839501526
+alter resi 470, b = 1.76426373991052
+
+spectrum b,white E2, eE2, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/E2_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/E2_2
+save ./DMS/figures/pymol/E2.pse
+
+select eE2, resi 468
+
+# label E3 region
+set_color E3, [0.36, 0.1, 0.08]
+
+select eE3, resi 462+518+357+516+394+396+393+427
+
+alter resi 462, b = 6.31610111473004
+alter resi 518, b = 3.78265828237884
+alter resi 357, b = 3.53953809248844
+alter resi 516, b = 3.06319553862155
+alter resi 394, b = 2.92334529956842
+alter resi 396, b = 2.51809814142582
+alter resi 393, b = 2.25923067403607
+alter resi 427, b = 2.19809154023061
+
+spectrum b,white E3, eE3, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/E3_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/E3_2
+save ./DMS/figures/pymol/E3.pse
+
+select eE3, resi 462
+
+# label F1 region
+set_color F1, [0.77, 0.56, 0.31]
+
+select eF1, resi 385+383+384+386+381
+
+alter resi 385, b = 7.81693430556535
+alter resi 383, b = 7.17369787774213
+alter resi 384, b = 6.68534715160237
+alter resi 386, b = 4.65076840349908
+alter resi 381, b = 2.6777625360076
+
+spectrum b,white F1, eF1, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/F1_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/F1_2
+save ./DMS/figures/pymol/F1.pse
+
+select eF1, resi 383
+
+# label F2 region
+set_color F2, [0.2, 0.31, 0.6]
+
+select eF2, resi 374+369+384+377+383+378+376+371
+
+alter resi 374, b = 9.09018461555305
+alter resi 369, b = 8.61590730667527
+alter resi 384, b = 8.48513704034718
+alter resi 377, b = 7.43251147607099
+alter resi 383, b = 5.1825677550421
+alter resi 378, b = 3.75373177245701
+alter resi 376, b = 3.71377007386155
+alter resi 371, b = 3.55451042965986
+
+spectrum b,white F2, eF2, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/F2_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/F2_2
+save ./DMS/figures/pymol/F2.pse
+
+select eF2, resi 374
+
+# label F3 region
+set_color F3, [0.54, 0.64, 0.78]
+
+select eF3, resi 504+505+405+503+508+403+453+404
+
+alter resi 504, b = 11.1064303931592
+alter resi 505, b = 5.88306457799945
+alter resi 405, b = 5.37650322997598
+alter resi 503, b = 4.78777373463464
+alter resi 508, b = 2.75861163231731
+alter resi 403, b = 1.85392255151646
+alter resi 453, b = 1.71186880478623
+alter resi 404, b = 1.55092354136883
+
+spectrum b,white F3, eF3, minimum=2, maximum=6
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/F3_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/F3_2
+save ./DMS/figures/pymol/F3.pse
+
+select eF3, resi 504
+
+
+#### visualize 10 clusters on single RBD structure (Figure 2B) ####
+# right
+hide everything, 8we1
+show surface, 8we1
+color white, (model 8we1)
+set surface_color, -1, (model 8we1)
+set transparency, 0.0, (model 8we1)
+
+set_color A, [0.2, 0.47, 0.25]
+select eA, resi 455+460+456+403+475+505+417+493
+
+set_color F1, [0.77, 0.56, 0.31]
+select eF1, resi 385+383+384+386+381
+
+set_color F2, [0.2, 0.31, 0.6]
+select eF2, resi 374+369+384+377+383+378+376+371
+
+set_color F3, [0.54, 0.64, 0.78]
+select eF3, resi 504+505+405+503+508
+
+set surface_color, A, eA
+set transparency, 0.1, eA
+set surface_color, F1, eF1
+set transparency, 0.1, eF1
+set surface_color, F2, eF2
+set transparency, 0.1, eF2
+set surface_color, F3, eF3
+set transparency, 0.1, eF3
+
+bg_color white
+set surface_color_smoothing, 0
+set orthoscopic, on
+set depth_cue, off
+set surface_quality, 2
+set antialias, 2
+set specular, 0.15
+deselect
+
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/MainFigAF_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/MainFigAF_2
+save ./DMS/figures/pymol/MainFigAF.pse
+
+#left
+hide everything, 8we1
+show surface, 8we1
+color white, (model 8we1)
+set surface_color, -1, (model 8we1)
+set transparency, 0.0, (model 8we1)
+
+set_color B, [0.8, 0.31, 0.24]
+select eB, resi 478+481+483+486+484+479+485+472
+
+set_color C, [1, 0.87, 0.2]
+select eC, resi 490+493+484+452+494+449+483+481
+
+set_color D1, [0.31, 0.87, 0.64]
+select eD1, resi 444+346+445+446+440+448+499+450
+
+set_color D2, [0.29, 0.67, 0.19]
+select eD2, resi 445+446+440+444+500+499+449+498
+
+set_color E2, [0.67, 0.21, 0.31]
+select eE2, resi 357+468+356+352+354+490+470
+
+set_color E3, [0.36, 0.1, 0.08]
+select eE3, resi 462+518+357+516+394+396+393+427
+
+set surface_color, B, eB
+set transparency, 0.1, eB
+set surface_color, C, eC
+set transparency, 0.1, eC
+set surface_color, D2, eD2
+set transparency, 0.1, eD2
+set surface_color, D1, eD1
+set transparency, 0.1, eD1
+set surface_color, E2, eE2
+set transparency, 0.1, eE2
+set surface_color, E3, eE3
+set transparency, 0.1, eE3
+
+
+bg_color white
+set orthoscopic, on
+set depth_cue, off
+set surface_quality, 2
+set antialias, 2
+set specular, 0.15
+deselect
+
+rotate y, 180
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/MainFigBCDE_1
+rotate y, 180
+set ray_opaque_background, off
+ray 2000,1500
+png ./DMS/figures/pymol/MainFigBCDE_2
+save ./DMS/figures/pymol/MainFigBCDE.pse
