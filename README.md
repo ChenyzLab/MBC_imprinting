@@ -12,4 +12,4 @@ scMulti-omics folder contains: 1) Scripts for single cell multi-omics dataset an
 ## Citation
 This code was used to analyze deep mutational scanning(DMS) data and single cell multi-omics data for the project
 
-"Tunable immune imprinting of memory B cells to SARS-CoV-2 variants"
+"Pre-existing cross-reactive IgG memory B cell frequency shapes immune imprinting"
